@@ -1,3 +1,4 @@
+
 # Khadeeja's Little Universe — 22nd Birthday Experience
 
 A deeply personal, mobile-first interactive digital birthday universe built by **Iraj** for her best friend **Khadeeja (Dejuu)**, celebrating her 22nd birthday on **8 December 2026** and their friendship since **8 October 2024**.
