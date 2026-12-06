@@ -6,6 +6,8 @@
 // the paths below.
 // ============================================================================
 
+import { image } from "framer-motion/client";
+
 export const SITE_CONFIG = {
   recipientName: 'Khadeeja',
   nicknames: [
@@ -123,7 +125,7 @@ export const MEMORIES = [
     tag: 'Wind & Laughter',
     rotation: '-1.8deg',
     tapeColor: 'gold',
-    photo: null,
+    photo: '/images/photo-27.jpeg',
     illustrationType: 'scooty',
     slotLabel: 'Scooty Ride Snapshot Slot (Upload or add in /public/images/)',
   },
@@ -136,7 +138,7 @@ export const MEMORIES = [
     tag: 'Future Headquarters',
     rotation: '1.6deg',
     tapeColor: 'rose',
-    photo: null,
+    photo: '/images/photo-23.jpeg',
     illustrationType: 'software-house',
     slotLabel: 'Systems Software House Break Slot',
   },
@@ -149,7 +151,7 @@ export const MEMORIES = [
     tag: 'Cardio & Commentary',
     rotation: '-1.4deg',
     tapeColor: 'lavender',
-    photo: null,
+    photo: '/images/photo-25.jpeg',
     illustrationType: 'gym',
     slotLabel: 'University Gym Selfie Slot',
   },
@@ -173,7 +175,7 @@ export const MEMORIES = [
     tag: 'Top Secret Lore',
     rotation: '-1.6deg',
     tapeColor: 'rose',
-    photo: null,
+    photo: '/images/photo-26.jpeg',
     illustrationType: 'cockroach',
     slotLabel: 'Evidence Folder • Strictly Confidential',
   },
@@ -186,7 +188,7 @@ export const MEMORIES = [
     tag: 'University History',
     rotation: '1.3deg',
     tapeColor: 'lavender',
-    photo: null,
+    photo: '/images/photo-24.jpeg',
     illustrationType: 'khurram',
     slotLabel: 'Archive Case #KH-01',
   },
